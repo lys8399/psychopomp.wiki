@@ -4,4 +4,4 @@ In our game, a psychopomp is a form some people take on after death.  The Player
 
 Many Psychopomps, already twisted and tainted in the soul, are incredibly jealous of The Departed, and seek to steal their souls in order to restore their own, rather than completing their duties.  However, this often causes their souls to become more tainted than before; as their souls become increasingly tainted, they lose their humanity, begin to forget their mortal lives, and become Fargone.
 
-While Psychopomps, like Ghosts, are distinct from The Departed, in that they are unable to cross over, and in that they are considered Lost Souls, only Ghosts are able to visit the mortal realm.  Their influence is restricted to the Crossroads.
+While Psychopomps, like Ghosts, are distinct from The Departed, in that they are unable to cross over, and in that they are considered Lost Souls, only Ghosts are able to visit the mortal realm.  Their influence is restricted to [The Crossroads](https://github.com/lys8399/psychopomp/wiki/Crossroads).
