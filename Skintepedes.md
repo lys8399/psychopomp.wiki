@@ -1,1 +1,1 @@
-Skintepedes are a type of [Fargone](https://github.com/lys8399/psychopomp/wiki/Fargone) that dwells in the Cavern.  They look like many-legged insects the size of cats, with the faces of children.
+Skintepedes are a type of [Fargone](https://github.com/lys8399/psychopomp/wiki/Fargone) that dwells in [The Cavern](https://github.com/lys8399/psychopomp/wiki/Cavern).  They look like many-legged insects the size of cats, with the faces of children.
