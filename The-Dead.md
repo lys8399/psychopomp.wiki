@@ -2,11 +2,9 @@ There are many types of Dead in our game.  The reasoning behind a person’s for
 
 * [Psychopomp](https://github.com/lys8399/psychopomp/wiki/Psychopomps)
 * [The Departed](https://github.com/lys8399/psychopomp/wiki/The-Departed)
-* [Lost Souls](link)
-##Ghosts:##
-Ghosts are dead who are not yet ready to cross over to the Great Beyond.  They are distinct from Lost Souls and from the Departed because while they primarily exist in the post-mortal realm of the Crossroads, they have lingering ties to the mortal world, and may even be able to visit or to affect the land of the living.  So while Lost Souls are bound to the Crossroads and the Departed exist in the Crossroads but are destined for the Great Beyond, Ghosts exist in the Crossroads but are bound to the mortal realm.
+* [Lost Souls](https://github.com/lys8399/psychopomp/wiki/Lost-Souls)
+* [Ghosts](https://github.com/lys8399/psychopomp/wiki/Ghosts)
 
-Until they absolve themselves of their ties to the mortal realm, they cannot become Departed – even if their souls are untainted – and those Ghosts that linger too long in the Crossroads are doomed to become Lost Souls.  So while Ghosts are neither Departed nor Lost Souls, they have the potential to become either.
 
 ##Reapers:##
 are a special class of Psychopomp.  Also known as Grim, they are death personified.  Skeletons, armed with scythes, who cut off people’s lives as if harvesting grain.  Their task is to end the lives of the living, before they are conducted by Psychopomps to the Great Beyond.
