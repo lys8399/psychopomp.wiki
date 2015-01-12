@@ -1,18 +1,8 @@
 There are many types of Dead in our game.  The reasoning behind a person’s form in the afterlife and difference between the different types will be explained here.  In brief, one’s post-mortem form depends on a few factors but mainly it comes down to what sort of soul the person had in life, whether or not they have unfinished business to attend to in the real world, and their ability to cross over (reach the Great Beyond).
 
-##Psychopomps:##
-By definition, psychopomps are creatures, spirits, angels, or deities in many religions whose responsibility is to escort newly deceased souls from Earth to the afterlife. Their role is simply to provide safe passage, to conduct spirits or souls to the other world.
+*[Psychopomp](https://github.com/lys8399/psychopomp/wiki/Psychopomps)
+*[The Departed](link)
 
-In our game, a psychopomp is a form some people take on after death.  The Player Character, for example, is a Psychopomp.  The Psychopomp is forced to take on his role of servitude, conveying the dead into the afterlife, because their souls are tainted by sin.  In order to atone for the guilt, they must complete their duties as Psychopomp, until their sins can be absolved.  After this, they may transcend their role as Psychopomp and eventually become Departed.
-
-Many Psychopomps, already twisted and tainted in the soul, are incredibly jealous of The Departed, and seek to steal their souls in order to restore their own, rather than completing their duties.  However, this often causes their souls to become more tainted than before; as their souls become increasingly tainted, they lose their humanity, begin to forget their mortal lives, and become Fargone.
-
-While Psychopomps, like Ghosts, are distinct from The Departed, in that they are unable to cross over, and in that they are considered Lost Souls, only Ghosts are able to visit the mortal realm.  Their influence is restricted to the Crossroads.
-
-##The Departed:##
-The dead, the recently deceased, a soul to be transported from the realm of the living to the Great Beyond.  Not all Dead are considered Departed; in fact, most aren’t.  What makes The Departed special is that their souls are innocent, and they have no further attachments to the mortal realm.  As such, they are free to cross over to the Great Beyond.  Unlike other Dead, the Departed retain their memories of their mortal lives, although it often takes them some time to come to terms with their death.
-
-Because The Departed are untainted, they are desirable by Lost Souls of all kinds (Fargone, Reapers, and Psychopomps), who would steal their souls if given the chance.  Like Lost Souls, The Departed are distinct from Ghosts in that they are unable visit or affect the mortal realm.  Unlike Lost Souls, however, Departed are not bound to the crossroads, but to the Great Beyond.
 
 ##Lost Souls:##
 Any soul which does not reach its Final Destination may become Lost.  While the Departed begin their journeys through the Crossroads with their memories and souls intact, if they linger too long in this realm (or if their souls eaten away by Lost Souls), the Departed become tainted and become Lost themselves.  Whoever they were in life is soon forgotten, their humanity fades away, and they are doomed to wander the Crossroads.  In time, without purpose, they become Fargone, or they take on the role of Psychopomp or Reaper in order to cleanse their soul again.
